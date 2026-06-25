@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt — Magma | Angebot anfordern</title>
+<meta name="description" content="Kontaktieren Sie Magma für ein kostenloses Angebot — Stuckateur und Innenausbau in [Region].">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="magma-logo-hell.png" alt="Magma Startseite"></a>
+    <nav class="main"><ul>
+      <li><a href="index.html">Start</a></li>
+      <li><a href="leistungen.html">Leistungen</a></li>
+      <li><a href="referenzen.html">Referenzen</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+      <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+    </ul></nav>
+    <a class="nav-cta" href="tel:+490000000000">☎ 0XXXX · XXXXX</a>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false">≡</button>
+  </div>
+  <div class="mobile" id="mobile">
+    <a href="index.html">Start</a><a href="leistungen.html">Leistungen</a><a href="referenzen.html">Referenzen</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Start</a> · Kontakt</div>
+    <h1>Lassen Sie uns sprechen</h1>
+    <p>Beschreiben Sie kurz Ihr Vorhaben — wir melden uns in der Regel innerhalb von 24 Stunden mit einer ersten Einschätzung.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <form id="contactForm">
+        <div class="field"><label for="name">Name</label><input id="name" type="text" placeholder="Vor- und Nachname" required></div>
+        <div class="row2">
+          <div class="field"><label for="phone">Telefon</label><input id="phone" type="tel" placeholder="0XXX XXXXXXX"></div>
+          <div class="field"><label for="email">E-Mail</label><input id="email" type="email" placeholder="name@beispiel.de" required></div>
+        </div>
+        <div class="field"><label for="gewerk">Gewünschtes Gewerk</label>
+          <select id="gewerk"><option>Stuckateur & Putz</option><option>Trockenbau</option><option>Estrich</option><option>Malerarbeiten</option><option>Sanitär</option><option>Mehrere / noch unklar</option></select>
+        </div>
+        <div class="field"><label for="msg">Ihr Projekt</label><textarea id="msg" placeholder="Was möchten Sie machen lassen? Wo? Bis wann?"></textarea></div>
+        <button type="submit" class="btn btn-primary">Anfrage senden</button>
+        <p class="form-note">Demo-Formular — im Live-Betrieb landet die Anfrage in Ihrem Postfach.</p>
+        <div class="form-ok" id="formOk">Danke! Im echten Betrieb wäre Ihre Anfrage jetzt unterwegs.</div>
+      </form>
+    </div>
+    <div class="cinfo reveal">
+      <div><div class="k">Direkt anrufen</div><a class="phone" href="tel:+490000000000">0XXXX · XXX XX XX</a></div>
+      <div><div class="k">E-Mail</div><p>info@magma-[ort].de</p></div>
+      <div><div class="k">Einzugsgebiet</div><p>[Region] und Umkreis von ca. 50 km</p></div>
+      <div><div class="k">Erreichbarkeit</div><p>Mo–Fr 7:00–17:00 Uhr · Sa nach Vereinbarung</p></div>
+      <div><div class="k">Standort</div><div class="mapph">Platzhalter — Karte / Anfahrt</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand"><img src="magma-logo-dunkel.jpg" alt="Magma"><p>Stuckateur- und Innenausbauarbeiten aus einer Hand in [Region].</p></div>
+      <div class="foot-cols">
+        <div><div class="k">Leistungen</div><a href="leistungen.html">Stuckateur & Putz</a><a href="leistungen.html">Trockenbau</a><a href="leistungen.html">Estrich</a><a href="leistungen.html">Malerarbeiten</a><a href="leistungen.html">Sanitär</a></div>
+        <div><div class="k">Unternehmen</div><a href="ueber-uns.html">Über uns</a><a href="referenzen.html">Referenzen</a><a href="kontakt.html">Kontakt</a></div>
+        <div><div class="k">Rechtliches</div><a href="#">Impressum</a><a href="#">Datenschutz</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Magma · [Firmenname] · [Anschrift]</span><span>Tel. 0XXXX · XXXXX</span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
